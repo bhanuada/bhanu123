@@ -1,0 +1,27 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "encrypt:credentials": "node utils/encrypt-credentials.js",
+    "test:api": "npx playwright test --project=api --project=api-logout",
+    "test_dev": "cross-env NODE_ENV=dev npx playwright test ",
+    "test_Demo": "cross-env NODE_ENV=demo npx playwright test ",
+    "test_demo_Cr": "cross-env NODE_ENV=demo  npx playwright test --projetc=chrmium --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^26.6.5"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^18.0.9"
+  }
+}
