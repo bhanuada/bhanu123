@@ -7,4 +7,5 @@ test('logout invalidates the isolated authenticated session', async ({ authApi, 
   const protectedResponse = await employeeApi.searchEmployees({ limit: 1 });
   expect(protectedResponse.status()).toBe(401);
   expect(await protectedResponse.json()).toHaveProperty('error');
+  
 });
